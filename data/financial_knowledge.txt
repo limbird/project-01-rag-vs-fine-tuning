@@ -1,0 +1,39 @@
+Revenue is income from selling goods or services before expenses. Net income is the profit remaining after expenses, interest and taxes.
+
+Gross profit equals revenue minus cost of goods sold (COGS).
+
+A high debt-to-equity ratio means greater reliance on debt relative to shareholders equity, which can increase financial leverage and risk.
+
+Current ratio equals current assets divided by current liabilities and measures short-term liquidity.
+
+Negative operating cash flow means cash used in operations exceeds cash generated. It may indicate operating weakness or working-capital pressure; context matters.
+
+EBITDA means earnings before interest, taxes, depreciation and amortization. It is not the same as cash flow.
+
+Higher interest expense, all else equal, reduces profit before tax and usually reduces net income.
+
+ROE measures profit relative to shareholders equity. ROA measures profit relative to total assets.
+
+Basic EPS is net income available to ordinary shareholders divided by weighted-average ordinary shares outstanding.
+
+A declining gross margin may indicate rising input costs, lower selling prices, unfavorable product mix or weaker pricing power.
+
+Working capital equals current assets minus current liabilities.
+
+The quick ratio measures ability to meet short-term obligations using liquid assets divided by current liabilities.
+
+Free cash flow is commonly operating cash flow minus capital expenditures and indicates cash remaining after capital investment.
+
+Financial statement analysis evaluates performance, financial position and cash flows to support decisions.
+
+A high inventory turnover generally suggests inventory is sold or used relatively quickly, but should be assessed against industry context.
+
+Net profit margin equals net income divided by revenue, expressed as a percentage.
+
+CapEx acquires or improves long-term assets. OpEx supports day-to-day business operations.
+
+A falling receivables turnover ratio may indicate slower customer collections, looser credit terms or a change in customer mix.
+
+Net income follows accrual accounting and can include non-cash items. Cash flow helps assess actual cash generation and liquidity.
+
+Peer comparison provides context for evaluating performance and financial position; business models and accounting policies also matter.

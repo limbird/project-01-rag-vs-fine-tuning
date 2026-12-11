@@ -1,0 +1,10 @@
+{
+  "mode": "finetuning",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "questions": 20,
+  "mean_accuracy_proxy": 0.4941649999999999,
+  "mean_latency_seconds": 2.83229,
+  "estimated_api_cost_usd": 0.0,
+  "training_seconds": 25.38,
+  "accuracy_note": "Expected-point lexical coverage proxy; not expert semantic grading."
+}

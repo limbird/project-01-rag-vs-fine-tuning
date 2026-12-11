@@ -1,0 +1,219 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is the difference between revenue and net income?",
+    "expected_points": [
+      "revenue",
+      "expenses",
+      "net income",
+      "profit"
+    ],
+    "reference_answer": "Revenue is income from selling goods or services before expenses. Net income is the profit remaining after expenses, interest and taxes."
+  },
+  {
+    "id": "Q02",
+    "question": "How is gross profit calculated?",
+    "expected_points": [
+      "revenue",
+      "cost of goods sold",
+      "subtract"
+    ],
+    "reference_answer": "Gross profit equals revenue minus cost of goods sold (COGS)."
+  },
+  {
+    "id": "Q03",
+    "question": "What does a high debt-to-equity ratio indicate?",
+    "expected_points": [
+      "debt",
+      "equity",
+      "financial leverage",
+      "risk"
+    ],
+    "reference_answer": "A high debt-to-equity ratio means greater reliance on debt relative to shareholders equity, which can increase financial leverage and risk."
+  },
+  {
+    "id": "Q04",
+    "question": "How do you calculate the current ratio?",
+    "expected_points": [
+      "current assets",
+      "current liabilities",
+      "divide"
+    ],
+    "reference_answer": "Current ratio equals current assets divided by current liabilities and measures short-term liquidity."
+  },
+  {
+    "id": "Q05",
+    "question": "What can negative operating cash flow indicate?",
+    "expected_points": [
+      "cash",
+      "operations",
+      "may",
+      "liquidity"
+    ],
+    "reference_answer": "Negative operating cash flow means cash used in operations exceeds cash generated. It may indicate operating weakness or working-capital pressure; context matters."
+  },
+  {
+    "id": "Q06",
+    "question": "What is EBITDA?",
+    "expected_points": [
+      "earnings",
+      "interest",
+      "taxes",
+      "depreciation",
+      "amortization"
+    ],
+    "reference_answer": "EBITDA means earnings before interest, taxes, depreciation and amortization. It is not the same as cash flow."
+  },
+  {
+    "id": "Q07",
+    "question": "How can increasing interest expense affect net income?",
+    "expected_points": [
+      "interest expense",
+      "before tax",
+      "net income",
+      "decrease"
+    ],
+    "reference_answer": "Higher interest expense, all else equal, reduces profit before tax and usually reduces net income."
+  },
+  {
+    "id": "Q08",
+    "question": "What is the difference between ROE and ROA?",
+    "expected_points": [
+      "return on equity",
+      "shareholders",
+      "return on assets",
+      "assets"
+    ],
+    "reference_answer": "ROE measures profit relative to shareholders equity. ROA measures profit relative to total assets."
+  },
+  {
+    "id": "Q09",
+    "question": "How is basic earnings per share calculated?",
+    "expected_points": [
+      "net income",
+      "preferred dividends",
+      "weighted average",
+      "shares"
+    ],
+    "reference_answer": "Basic EPS is net income available to ordinary shareholders divided by weighted-average ordinary shares outstanding."
+  },
+  {
+    "id": "Q10",
+    "question": "What might a declining gross profit margin indicate?",
+    "expected_points": [
+      "gross profit",
+      "revenue",
+      "cost of goods sold",
+      "pricing",
+      "cost"
+    ],
+    "reference_answer": "A declining gross margin may indicate rising input costs, lower selling prices, unfavorable product mix or weaker pricing power."
+  },
+  {
+    "id": "Q11",
+    "question": "What is working capital?",
+    "expected_points": [
+      "current assets",
+      "current liabilities",
+      "short-term"
+    ],
+    "reference_answer": "Working capital equals current assets minus current liabilities."
+  },
+  {
+    "id": "Q12",
+    "question": "What does a quick ratio measure?",
+    "expected_points": [
+      "liquid assets",
+      "current liabilities",
+      "short-term obligations"
+    ],
+    "reference_answer": "The quick ratio measures ability to meet short-term obligations using liquid assets divided by current liabilities."
+  },
+  {
+    "id": "Q13",
+    "question": "Why is free cash flow important?",
+    "expected_points": [
+      "operating cash flow",
+      "capital expenditures",
+      "cash",
+      "investment"
+    ],
+    "reference_answer": "Free cash flow is commonly operating cash flow minus capital expenditures and indicates cash remaining after capital investment."
+  },
+  {
+    "id": "Q14",
+    "question": "What is the purpose of financial statement analysis?",
+    "expected_points": [
+      "performance",
+      "financial position",
+      "cash flows",
+      "decisions"
+    ],
+    "reference_answer": "Financial statement analysis evaluates performance, financial position and cash flows to support decisions."
+  },
+  {
+    "id": "Q15",
+    "question": "What does a high inventory turnover ratio generally suggest?",
+    "expected_points": [
+      "inventory",
+      "sales",
+      "efficient",
+      "period"
+    ],
+    "reference_answer": "A high inventory turnover generally suggests inventory is sold or used relatively quickly, but should be assessed against industry context."
+  },
+  {
+    "id": "Q16",
+    "question": "How is net profit margin calculated?",
+    "expected_points": [
+      "net income",
+      "revenue",
+      "percentage"
+    ],
+    "reference_answer": "Net profit margin equals net income divided by revenue, expressed as a percentage."
+  },
+  {
+    "id": "Q17",
+    "question": "What is the difference between capital expenditure and operating expenditure?",
+    "expected_points": [
+      "capital expenditure",
+      "long-term assets",
+      "operating expenditure",
+      "day-to-day"
+    ],
+    "reference_answer": "CapEx acquires or improves long-term assets. OpEx supports day-to-day business operations."
+  },
+  {
+    "id": "Q18",
+    "question": "What does a falling accounts receivable turnover ratio potentially indicate?",
+    "expected_points": [
+      "receivables",
+      "collections",
+      "slower",
+      "credit"
+    ],
+    "reference_answer": "A falling receivables turnover ratio may indicate slower customer collections, looser credit terms or a change in customer mix."
+  },
+  {
+    "id": "Q19",
+    "question": "Why should cash flow be reviewed alongside net income?",
+    "expected_points": [
+      "accrual",
+      "non-cash",
+      "cash generation",
+      "liquidity"
+    ],
+    "reference_answer": "Net income follows accrual accounting and can include non-cash items. Cash flow helps assess actual cash generation and liquidity."
+  },
+  {
+    "id": "Q20",
+    "question": "What is the purpose of comparing financial ratios with industry peers?",
+    "expected_points": [
+      "benchmark",
+      "industry",
+      "performance",
+      "context"
+    ],
+    "reference_answer": "Peer comparison provides context for evaluating performance and financial position; business models and accounting policies also matter."
+  }
+]
